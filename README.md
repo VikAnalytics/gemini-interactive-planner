@@ -21,6 +21,8 @@ Your main Claude conversation stays clean. Your token bill stays low. Your conte
   resumes implementation with the plan in context
 ```
 
+> **This package is the Gemini-only flavor.** Want pluggable model providers (Llama, Mistral, future alternates)? See the multi-LLM sibling: [`alt-llm-planner`](https://github.com/VikAnalytics/alt-llm-planner). Same UX, broader provider surface.
+
 ---
 
 ## The problem

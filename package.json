@@ -31,6 +31,14 @@
     "planner",
     "architect"
   ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/VikAnalytics/gemini-interactive-planner.git"
+  },
+  "bugs": {
+    "url": "https://github.com/VikAnalytics/gemini-interactive-planner/issues"
+  },
+  "homepage": "https://github.com/VikAnalytics/gemini-interactive-planner#readme",
   "license": "MIT",
   "dependencies": {
     "@google/generative-ai": "^0.21.0",
